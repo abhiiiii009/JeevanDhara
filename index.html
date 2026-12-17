@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JeevanDhara | Community Blood Donor and Emergency Volunteer Network</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--alt:#F5F5F5;--surface:#fff;--ink:#222;--red:#C8102E;--deep:#9B0D24;--line:#D9D9D9;--muted:#5F5F5F;--sun:#FFD54A;--ok:#1B7F3B;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141011;--alt:#1C1618;--surface:#1C1618;--ink:#F1ECEC;--red:#E5384F;--deep:#8A1224;--line:#3A2F31;--muted:#B4A8AA;--ok:#5CD08A}}
+:root[data-theme="dark"]{--bg:#141011;--alt:#1C1618;--surface:#1C1618;--ink:#F1ECEC;--red:#E5384F;--deep:#8A1224;--line:#3A2F31;--muted:#B4A8AA;--ok:#5CD08A}
+*{box-sizing:border-box}
+html{font-size:16px}
+body{margin:0;font:1rem/1.55 "Noto Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1{font-size:1.6rem;line-height:1.2;margin:0 0 16px;padding-bottom:8px;border-bottom:3px solid var(--red)}
+h2{font-size:1.1rem;margin:0 0 10px}
+a{color:var(--red)}
+.util{display:flex;justify-content:space-between;gap:10px;padding:5px 5vw;background:var(--alt);border-bottom:1px solid var(--line);font-size:.8rem}
+.util a{color:var(--ink)}.util button{margin-left:4px;padding:0 6px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;font-size:.8rem}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 5vw;background:var(--bg)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand b{display:block;font-size:1.5rem;line-height:1.1;color:var(--red)}.brand small{display:block;color:var(--muted);font-size:.78rem;max-width:30em}
+.logo{flex:none}
+#nav{display:flex;overflow-x:auto;padding:0 5vw;background:var(--red)}
+#nav a{padding:11px 16px;color:#fff;text-decoration:none;white-space:nowrap;font-weight:500;font-size:.95rem;border-bottom:3px solid transparent}
+#nav a:hover{background:var(--deep)}#nav a.on{background:var(--deep);border-bottom-color:var(--sun)}
+main{max-width:1040px;margin:0 auto;padding:24px 5vw 48px}
+.muted,small{color:var(--muted)}
+.btn{display:inline-block;padding:10px 22px;border:0;border-radius:4px;background:var(--red);color:#fff;font:600 1rem "Noto Sans",sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{background:var(--deep)}
+.btn.ghost{background:var(--surface);color:var(--red);box-shadow:inset 0 0 0 1.5px var(--red)}
+.sos{background:var(--red)}.big{display:block;width:100%;padding:14px;font-size:1.05rem}
+.top .sos{padding:10px 18px;font-size:.95rem}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+label{display:block;margin:0 0 12px;font-weight:500;font-size:.92rem}
+input,select{display:block;width:100%;margin-top:4px;padding:9px 11px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid #9A9A9A;border-radius:3px}
+.panel{border:1px solid var(--line);background:var(--surface);margin-bottom:16px}
+.ph{margin:0;padding:9px 16px;background:var(--red);color:#fff;font-size:1rem}
+.pb{padding:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:18px;margin-bottom:14px}
+.narrow{max-width:540px;margin:0 auto}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid3{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:560px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+.two{display:grid;grid-template-columns:1.7fr 1fr;gap:24px}.two.even{grid-template-columns:1.2fr 1fr}
+@media(max-width:800px){.two,.two.even{grid-template-columns:1fr}.top .sos{padding:8px 12px}.brand small{display:none}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center}
+.stats div{background:var(--alt);padding:12px 6px}.stats b{display:block;font-size:1.6rem;color:var(--red)}
+.or{display:flex;align-items:center;gap:12px;margin:4px 0 14px;color:var(--muted);font-size:.9rem}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.huge{font:700 2rem "Noto Sans",sans-serif;text-align:center;padding:12px}
+.hint{min-height:1.5em;margin:6px 0 10px;text-align:center;font-weight:500}.hint.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+details{border:1px solid var(--line);padding:10px 14px;margin-bottom:8px;background:var(--surface)}summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0}
+.cert{margin-top:16px;padding:22px;text-align:center;border:6px double var(--red);background:var(--surface)}.cert h2{color:var(--red)}
+.ok{color:var(--ok)}.hint.bad{color:var(--red)}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:16px}
+.chip{padding:11px 0;border:1.5px solid var(--red);border-radius:4px;background:var(--surface);color:var(--red);font:700 1.1rem "Noto Sans",sans-serif;cursor:pointer}
+.chip.on{background:var(--red);color:#fff}
+.list a,.list div.item{display:flex;gap:14px;align-items:baseline;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.list a b{color:var(--red)}
+.tag{display:inline-block;min-width:2.8em;text-align:center;padding:1px 8px;border-radius:3px;background:var(--red);color:#fff;font-weight:700}
+.pill{display:inline-block;padding:1px 10px;border-radius:3px;background:var(--alt);border:1px solid var(--line);font-size:.82rem;font-weight:600;margin-right:4px}
+.link{display:flex;gap:14px;align-items:flex-end;justify-content:space-between}.link>div{flex:1}
+.flash{padding:12px 16px;background:var(--alt);border-left:5px solid var(--ok);margin-bottom:14px}.flash.err{border-color:var(--red)}
+.check{display:flex;gap:10px;align-items:center;font-weight:400}.check input{width:auto;margin:0}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}
+th{background:var(--red);color:#fff}th,td{text-align:left;padding:8px 10px;border:1px solid var(--line)}
+tr:nth-child(even) td{background:var(--alt)}
+.ok{color:var(--ok)}.bad{color:var(--red)}
+.ans{font-size:1.1rem;margin:14px 0}
+.note{font-size:.82rem;color:var(--muted);margin-top:30px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="util"><a href="#main" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to main content</a><span><a href="#banklogin" id="bnk">Blood Bank Login</a> | Text size <button data-s="14">A-</button><button data-s="16">A</button><button data-s="18">A+</button></span></div>
+<header class="top"><a class="brand" href="#"><svg class="logo" width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><path d="M22 3C22 3 8 18 8 28a14 14 0 0 0 28 0C36 18 22 3 22 3z" fill="#C8102E"/><path d="M22 20v14M15 27h14" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/></svg><span><b>JeevanDhara</b><small>Community Blood Donor and Emergency Volunteer Network</small></span></a><a class="btn sos" href="#emergency">Emergency Blood Request</a></header>
+<nav id="nav" aria-label="Main"></nav>
+<main id="main" tabindex="-1"><div id="flash"></div><div id="view"></div>
+<p class="note" id="note">Demo version with sample data. Nothing is sent or saved. SMS, WhatsApp and Gmail alerts are simulated.</p></main>
+
+<script>
+const G=["A+","A-","B+","B-","AB+","AB-","O+","O-"];
+const GIVE={"O-":G,"O+":["O+","A+","B+","AB+"],"A-":["A-","A+","AB-","AB+"],"A+":["A+","AB+"],"B-":["B-","B+","AB-","AB+"],"B+":["B+","AB+"],"AB-":["AB-","AB+"],"AB+":["AB+"]};
+const COMP=["Whole Blood","Platelets","Plasma","Red Cells"];
+const st=k=>Object.fromEntries(COMP.map((c,j)=>[c,Object.fromEntries(G.map((g,i)=>[g,(k*(i+3+j*2))%11]))]));
+const S={me:null,pre:"",last:null,
+ users:[{n:"Demo Donor",e:"demo@jeevandhara.test",p:"demo123",ph:"+919800000000",g:"O+",c:"Bengaluru",ok:1,last:"2026-03-10",wa:1,mail:0,vol:[],dons:[{d:"2026-03-10",b:"City Central Blood Bank"}],appts:[]}],
+ others:[{n:"Ravi K",g:"O+",c:"Bengaluru",ok:1,ph:"+919876543210",wa:1,mail:1},{n:"Meera S",g:"O+",c:"Bengaluru",ok:1,ph:"+919876500001",wa:0,mail:0},{n:"Arjun P",g:"B+",c:"Bengaluru",ok:0,ph:"+919876500002",wa:1,mail:0},{n:"Asha R",g:"A+",c:"Mysuru",ok:1,ph:"+919876500003",wa:0,mail:1}],
+ banks:[{n:"City Central Blood Bank",c:"Bengaluru",ph:"+919000000001",cat:"Government",lat:12.9716,lng:77.5946,s:st(3)},{n:"Sunrise Hospital Blood Centre",c:"Bengaluru",ph:"+919000000004",cat:"Private",lat:12.9352,lng:77.6245,s:st(5)},{n:"Red Cross Blood Centre",c:"Mysuru",ph:"+919000000002",cat:"Charitable",lat:12.2958,lng:76.6394,s:st(7)},{n:"District Hospital Blood Bank",c:"Belagavi",ph:"+919000000003",cat:"Government",lat:15.8497,lng:74.4977,s:st(4)}],
+ q:{c:"",g:""},breqs:[],rb:"",bank:null,
+ reqs:[{g:"B-",u:1,h:"Manipal Hospital",c:"Bengaluru",who:"Dev",ph:"+919000011111",t:"12 min ago"}],
+ camps:[{n:"Campus donation drive",d:"Sat 12 Dec, 9 am",p:"Engineering College Auditorium, Bengaluru",r:0},{n:"Red Cross open camp",d:"Sun 20 Dec, 10 am",p:"Town Hall, Mysuru",r:0},{n:"New Year blood drive",d:"Sat 9 Jan, 9 am",p:"District Hospital, Belagavi",r:0}]};
+const $=s=>document.querySelector(s),esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const flash=(m,e)=>{$("#flash").innerHTML=m?`<p class="flash ${e?"err":""}" role="status">${esc(m)}</p>`:""};
+const same=(a,b)=>a.trim().toLowerCase()===b.trim().toLowerCase();
+const parse=s=>{s=s.toUpperCase().replace(/\s+/g,"").replace(/POSITIVE|POS/,"+").replace(/NEGATIVE|NEG/,"-");return G.includes(s)?s:null};
+const days=d=>(Date.now()-new Date(d))/864e5, eligible=d=>d.ok&&(!d.last||days(d.last)>=90);
+const nextOk=d=>d.last?new Date(+new Date(d.last)+90*864e5).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}):"now";
+const alldon=()=>[...S.users,...S.others];
+const reqRow=r=>`<div class="item"><span><b class="tag">${r.g}</b> ${r.u} unit(s) at ${esc(r.h)}, ${esc(r.c)}</span><small>${r.t}</small></div>`;
+const go=h=>{location.hash=h};
+
+const R={
+start:{html:()=>`<div class="two"><section>
+<div class="panel"><h2 class="ph">Search blood availability</h2><form id="qs" class="pb"><div class="grid3"><label>City<input name="c" value="Bengaluru" required></label>
+<label>Blood group<select name="g"><option value="">All groups</option>${G.map(g=>`<option>${g}</option>`).join("")}</select></label></div><button class="btn">Search</button></form></div>
+<div class="panel"><h2 class="ph">About JeevanDhara</h2><div class="pb"><p>Find blood banks and stock in your city, register as a donor, join camps and volunteer. In an emergency, one request alerts nearby blood banks and matching donors by SMS, WhatsApp and Gmail.</p>
+<div class="stats"><div><b>${alldon().length}</b>donors</div><div><b>${S.banks.length}</b>blood banks</div><div><b>${S.reqs.length}</b>open requests</div></div></div></div></section>
+<aside><div class="panel"><h2 class="ph">Donor Login</h2><form id="login" class="pb"><label>Email<input name="e" type="email" required></label><label>Password<input name="p" type="password" required></label>
+<button class="btn big">Log in</button><p class="muted">New donor? <a href="#signup">Register here</a><br><small>Demo: demo@jeevandhara.test / demo123</small></p></form></div>
+<div class="or">or, without an account</div><a class="btn sos big" href="#emergency">Emergency: log in later</a></aside></div>`,
+bind(){$("#login").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),u=S.users.find(u=>u.e===f.get("e").trim().toLowerCase()&&u.p===f.get("p"));
+ if(u){S.me=u;go("home")}else flash("Email or password is wrong.",1)};
+ $("#qs").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);S.q={c:f.get("c"),g:f.get("g")};go("find")}}},
+
+signup:{html:()=>`<form id="su" class="card narrow"><h1>Create your account</h1><label>Full name<input name="n" required></label><label>Email<input name="e" type="email" required></label>
+<label>Password<input name="p" type="password" minlength="6" required></label><label>Phone number<input name="ph" type="tel" required></label>
+<div class="grid2"><label>Blood group<select name="g">${G.map(g=>`<option>${g}</option>`).join("")}</select></label><label>City<input name="c" required value="Bengaluru"></label></div>
+<button class="btn big">Continue</button></form>`,
+bind(){$("#su").onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
+ if(S.users.some(u=>u.e===f.e.toLowerCase()))return flash("That email already has an account.",1);
+ S.me={...f,e:f.e.toLowerCase(),ok:1,last:"",wa:0,mail:0,vol:[],dons:[],appts:[]};S.users.push(S.me);go("connect")}}},
+
+connect:{html:()=>`<div class="narrow"><h1>Link your accounts</h1><p class="muted">Optional. Get alerts on WhatsApp and Gmail as well as SMS. You can skip this and do it later in your profile.</p>
+<div class="card link"><div><h2>WhatsApp</h2><input id="wa" type="tel" value="${esc(S.me.ph)}" aria-label="WhatsApp number"></div><button class="btn" id="bwa"></button></div>
+<div class="card link"><div><h2>Gmail</h2><input id="gm" type="email" value="${esc(S.me.e)}" aria-label="Gmail address"></div><button class="btn" id="bgm"></button></div>
+<div class="row"><a class="btn ghost" href="#home">Skip for now</a><a class="btn" href="#home">Continue</a></div></div>`,
+bind(){const p=()=>{$("#bwa").textContent=S.me.wa?"Linked":"Link WhatsApp";$("#bgm").textContent=S.me.mail?"Connected":"Connect Gmail"};p();
+ $("#bwa").onclick=()=>{S.me.wa=!S.me.wa;p()};$("#bgm").onclick=()=>{S.me.mail=!S.me.mail;p()}}},
+
+emergency:{html:()=>`<div class="narrow"><h1>Emergency blood request</h1><p class="muted">No login needed. Type the blood group or tap it, then send.</p>
+<form id="em"><label>Blood group<input id="bg" class="huge" autocomplete="off" placeholder="O+ or AB negative" value="${esc(S.pre)}"></label><p id="hint" class="hint"></p>
+<div class="chips">${G.map(g=>`<button type="button" class="chip" data-g="${g}">${g}</button>`).join("")}</div>
+<div class="grid2"><label>City<input name="c" required value="${S.me?esc(S.me.c):""}"></label><label>Units<input name="u" type="number" min="1" max="20" value="1"></label></div>
+<label>Hospital<input name="h" required></label>
+<div class="grid2"><label>Your name<input name="n" required value="${S.me?esc(S.me.n):""}"></label><label>Your phone<input name="ph" type="tel" required value="${S.me?esc(S.me.ph):""}"></label></div>
+<button class="btn sos big" id="send">Send emergency alert</button></form></div>`,
+bind(){const bg=$("#bg"),upd=()=>{const g=parse(bg.value);S.pre=bg.value;
+  $("#hint").className="hint "+(g?"ok":bg.value?"bad":"");$("#hint").textContent=g?`${g} recognised`:bg.value?"Not a blood group yet":"";
+  $("#send").textContent=g?`Send alert for ${g}`:"Send emergency alert";document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c.dataset.g===g))};
+ bg.oninput=upd;document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>{bg.value=c.dataset.g;upd()});upd();
+ $("#em").onsubmit=e=>{e.preventDefault();const g=parse(bg.value);if(!g){flash("Enter a valid blood group, for example O+ or AB negative.",1);return bg.focus()}
+  const f=Object.fromEntries(new FormData(e.target));let banks=S.banks.filter(b=>same(b.c,f.c));if(!banks.length)banks=S.banks;
+  const ds=alldon().filter(d=>d.g===g&&same(d.c,f.c)&&eligible(d)&&d.ph!==f.ph);
+  S.last={g,c:f.c,h:f.h,rows:[...banks.map(b=>({to:b.n,k:"Blood bank",ch:["SMS"]})),...ds.map(d=>({to:d.n,k:"Donor",ch:["SMS",...(d.wa?["WhatsApp"]:[]),...(d.mail?["Gmail"]:[])]}))]};
+  S.reqs.unshift({g,u:f.u,h:f.h,c:f.c,who:f.n,ph:f.ph,t:"just now"});S.pre="";go("sent")}}},
+
+sent:{html:()=>{const L=S.last;if(!L)return`<p>No alert yet. <a href="#emergency">Send one</a></p>`;
+ return`<div class="narrow"><h1>Alert sent for ${L.g}</h1><p class="muted">${esc(L.h)}, ${esc(L.c)}. ${L.rows.length} recipient(s) were notified in this city.</p>
+ <div class="card list">${L.rows.map(r=>`<div class="item"><span><b>${esc(r.to)}</b> <small>${r.k}</small></span><span>${r.ch.map(c=>`<span class="pill">${c}</span>`).join("")}</span></div>`).join("")}</div>
+ <p class="muted">Keep your phone free. Donors who can help will call you directly.</p><div class="row"><a class="btn ghost" href="${S.me?"#home":"#"}">Done</a></div></div>`}},
+
+home:{html:()=>{const m=S.me,al=S.reqs.filter(r=>r.g===m.g&&same(r.c,m.c));
+ return`<h1>Hello, ${esc(m.n.split(" ")[0])}</h1><p class="muted">${m.g} donor in ${esc(m.c)}. ${eligible(m)?"You can donate now.":"You can donate again from "+nextOk(m)+"."}</p>
+ <div class="two"><div><h2>Alerts for your blood group</h2><div class="list">${al.map(r=>`<div class="item"><span><b class="tag">${r.g}</b> ${r.u} unit(s) at ${esc(r.h)}<br><small>Call ${esc(r.who)}: ${esc(r.ph)}</small></span><small>${r.t}</small></div>`).join("")||'<p class="muted">No one nearby needs '+m.g+' right now. You will get an alert when they do.</p>'}</div>
+ <h2 style="margin-top:24px">All open requests</h2><div class="list">${S.reqs.map(reqRow).join("")}</div></div>
+ <div><h2>Services</h2><div class="list"><a href="#find"><span><b>Blood Availability</b><br><small>Stock by city, group and component</small></span></a>
+ <a href="#nearby"><span><b>Nearby Blood Banks</b><br><small>Sorted by distance from you</small></span></a>
+ <a href="#request"><span><b>Request Blood</b><br><small>Including thalassemia patients</small></span></a>
+ <a href="#appointment"><span><b>Book an Appointment</b><br><small>Donate at a blood bank</small></span></a>
+ <a href="#donations"><span><b>My Donations</b><br><small>History and certificates</small></span></a>
+ <a href="#camps"><span><b>Donation Camps</b><br><small>Pre-register or add a camp</small></span></a>
+ <a href="#learn"><span><b>About Blood Donation</b><br><small>Eligibility, compatibility, FAQ</small></span></a></div></div></div>`}},
+
+find:{html:()=>`<h1>Blood Availability</h1><div class="panel"><h2 class="ph">Search</h2><div class="pb filters"><label>City<input id="fc" value="${esc(S.q.c||(S.me?S.me.c:"Bengaluru"))}"></label><label>Blood bank name<input id="fn" value="${esc(S.q.n||"")}"></label>
+<label>Blood group<select id="fg"><option value="">All groups</option>${G.map(g=>`<option ${S.q.g===g?"selected":""}>${g}</option>`).join("")}</select></label><label>Component<select id="fk">${COMP.map(c=>`<option ${S.q.k===c?"selected":""}>${c}</option>`).join("")}</select></label></div></div><div id="fr"></div>`,
+bind(){const u=()=>{const c=$("#fc").value,n=$("#fn").value,g=$("#fg").value,k=$("#fk").value;S.q={c,n,g,k};const bs=S.banks.filter(b=>(!c.trim()||same(b.c,c))&&b.n.toLowerCase().includes(n.toLowerCase())),ds=alldon().filter(d=>(!c.trim()||same(d.c,c))&&eligible(d));
+ $("#fr").innerHTML=`<h2>Blood banks (${bs.length})</h2><div class="scroll"><table><tr><th>S.No</th><th>Blood bank</th><th>City</th><th>Phone</th><th>Category</th><th>${g?"Units of "+g:"Total units"} (${k})</th><th></th></tr>
+ ${bs.map((b,i)=>{const n=g?b.s[k][g]:Object.values(b.s[k]).reduce((a,x)=>a+x,0);return`<tr><td>${i+1}</td><td><b>${esc(b.n)}</b></td><td>${esc(b.c)}</td><td><a href="tel:${b.ph}">${b.ph}</a></td><td>${b.cat}</td><td>${n?`<b class="ok">${n}</b>`:'<span class="bad">Not available</span>'}</td><td><button class="btn ghost" data-b="${esc(b.n)}">Request</button></td></tr>`}).join("")||'<tr><td colspan="7">No blood bank matches this search.</td></tr>'}</table></div>
+ <h2 style="margin-top:24px">Registered donors available now</h2><div class="scroll"><table><tr>${G.map(x=>`<th>${x}</th>`).join("")}</tr><tr>${G.map(x=>`<td>${ds.filter(d=>d.g===x).length}</td>`).join("")}</tr></table></div>
+ <p class="muted">Only counts are shown. Donor names and phone numbers stay private. Stock figures are sample data.</p>`;
+ document.querySelectorAll("[data-b]").forEach(x=>x.onclick=()=>{S.rb=x.dataset.b;go("request")})};
+ ["#fc","#fn"].forEach(i=>$(i).oninput=u);["#fg","#fk"].forEach(i=>$(i).onchange=u);u()}},
+
+nearby:{html:()=>`<h1>Nearby Blood Banks</h1><div class="panel"><div class="pb"><button class="btn" id="loc">Use my current location</button> <span id="ls" class="muted">Showing distance from Bengaluru centre.</span></div></div><div id="nr"></div>`,
+bind(){let o={lat:12.9716,lng:77.5946};const hav=(a,b,c,d)=>{const r=x=>x*Math.PI/180,k=Math.sin(r(c-a)/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(r(d-b)/2)**2;return 12742*Math.asin(Math.sqrt(k))};
+ const u=()=>{const L=S.banks.map(b=>({b,km:hav(o.lat,o.lng,b.lat,b.lng)})).sort((x,y)=>x.km-y.km);
+  $("#nr").innerHTML=`<div class="scroll"><table><tr><th>S.No</th><th>Blood bank</th><th>City</th><th>Phone</th><th>Category</th><th>Distance (km)</th></tr>${L.map((x,i)=>`<tr><td>${i+1}</td><td><b>${esc(x.b.n)}</b></td><td>${esc(x.b.c)}</td><td><a href="tel:${x.b.ph}">${x.b.ph}</a></td><td>${x.b.cat}</td><td>${x.km.toFixed(1)}</td></tr>`).join("")}</table></div>`};
+ $("#loc").onclick=()=>{if(!navigator.geolocation)return flash("Location is not available in this browser.",1);navigator.geolocation.getCurrentPosition(p=>{o={lat:p.coords.latitude,lng:p.coords.longitude};$("#ls").textContent="Distance from your current location.";u()},()=>flash("Location permission was denied. Showing distance from Bengaluru centre.",1))};u()}},
+
+request:{html:()=>{const m=S.me,mine=S.breqs.filter(r=>r.by===m.e);return`<h1>Request Blood</h1><div class="two even"><form id="rq" class="panel"><h2 class="ph">Online blood request</h2><div class="pb">
+<label>Request type<select name="t"><option>General patient</option><option>Thalassemia patient</option></select></label>
+<label>Blood bank<select name="b">${S.banks.map((b,i)=>`<option value="${i}" ${b.n===S.rb?"selected":""}>${esc(b.n)}, ${esc(b.c)}</option>`).join("")}</select></label>
+<div class="grid2"><label>Blood group<select name="g">${G.map(g=>`<option ${g===m.g?"selected":""}>${g}</option>`).join("")}</select></label><label>Component<select name="k">${COMP.map(c=>`<option>${c}</option>`).join("")}</select></label></div>
+<div class="grid2"><label>Units<input name="u" type="number" min="1" max="10" value="1"></label><label>Patient name<input name="p" required></label></div>
+<label>Contact phone<input name="ph" type="tel" required value="${esc(m.ph)}"></label><button class="btn big">Send request</button></div></form>
+<div><h2>My requests</h2><div class="list">${mine.map(r=>`<div class="item"><span><b class="tag">${r.g}</b> ${r.u} ${r.comp}<br><small>${esc(r.bank)}</small></span><span class="pill">${r.status}</span></div>`).join("")||'<p class="muted">No requests yet.</p>'}</div></div></div>`},
+bind(){$("#rq").onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),b=S.banks[f.b];S.breqs.unshift({id:Date.now(),bank:b.n,g:f.g,comp:f.k,u:f.u,patient:f.p,ph:f.ph,type:f.t,status:"Pending",by:S.me.e});S.rb="";R.request.render();flash("Request sent. You will get an SMS when the blood bank accepts or rejects it.")}}},
+
+appointment:{html:()=>{const m=S.me,today=new Date().toISOString().slice(0,10);return`<h1>Book a Donation Appointment</h1><div class="two even"><form id="ap" class="panel"><h2 class="ph">New appointment</h2><div class="pb"><label>Blood bank<select name="b">${S.banks.map(b=>`<option>${esc(b.n)}, ${esc(b.c)}</option>`).join("")}</select></label>
+<label>Date<input name="d" type="date" min="${today}" required></label><label>Time slot<select name="s"><option>9 am to 11 am</option><option>11 am to 1 pm</option><option>2 pm to 4 pm</option></select></label><button class="btn big">Confirm appointment</button></div></form>
+<div><h2>My appointments</h2><div class="list">${m.appts.map((a,i)=>`<div class="item"><span><b>${esc(a.b)}</b><br><small>${a.d}, ${a.s}</small></span><button class="btn ghost" data-x="${i}">Cancel</button></div>`).join("")||'<p class="muted">No appointments booked.</p>'}</div></div></div>`},
+bind(){$("#ap").onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));if(!eligible(S.me))return flash("You are not eligible yet. You can donate again from "+nextOk(S.me)+".",1);S.me.appts.push(f);R.appointment.render();flash("Appointment booked. A reminder SMS will be sent the day before.")};
+ document.querySelectorAll("[data-x]").forEach(b=>b.onclick=()=>{S.me.appts.splice(b.dataset.x,1);R.appointment.render()})}},
+
+donations:{html:()=>{const m=S.me,last=m.dons.map(x=>x.d).sort().pop()||"None";return`<h1>My Donations</h1><div class="stats" style="margin-bottom:18px"><div><b>${m.dons.length}</b>donations</div><div><b>${last}</b>last donation</div><div><b>${nextOk(m)}</b>next eligible</div></div>
+<div class="two even"><div><h2>Donation history</h2><div class="scroll"><table><tr><th>S.No</th><th>Date</th><th>Blood bank</th><th></th></tr>${m.dons.map((x,i)=>`<tr><td>${i+1}</td><td>${x.d}</td><td>${esc(x.b)}</td><td><button class="btn ghost" data-c="${i}">Certificate</button></td></tr>`).join("")||'<tr><td colspan="4">No donations recorded yet.</td></tr>'}</table></div><div id="cert"></div></div>
+<form id="ad" class="panel"><h2 class="ph">Add a donation</h2><div class="pb"><label>Date<input name="d" type="date" required></label><label>Blood bank<select name="b">${S.banks.map(b=>`<option>${esc(b.n)}</option>`).join("")}</select></label><button class="btn">Add record</button></div></form></div>`},
+bind(){const m=S.me;$("#ad").onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));m.dons.push({d:f.d,b:f.b});m.last=m.dons.map(x=>x.d).sort().pop();R.donations.render();flash("Donation recorded. Thank you.")};
+ document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{const x=m.dons[b.dataset.c];$("#cert").innerHTML=`<div class="cert"><h2>Certificate of Appreciation</h2><p>This is to certify that <b>${esc(m.n)}</b> (blood group ${m.g}) voluntarily donated blood at <b>${esc(x.b)}</b> on <b>${x.d}</b>. Donation number ${+b.dataset.c+1}.</p><p>Thank you for giving the gift of life.</p></div>`})}},
+
+learn:{html:()=>`<h1>About Blood Donation</h1><div class="two even"><div><h2>Why donate</h2><p>Blood cannot be manufactured. Each donation is separated into components, so one donation can help more than one patient.</p>
+<h2>Who can donate</h2><div class="list"><div class="item">Age 18 to 65 years</div><div class="item">Weight at least 50 kg</div><div class="item">Haemoglobin at least 12.5 g/dL, checked at the centre</div><div class="item">Feeling well, and 90 days since the last donation</div></div>
+<div class="row"><a class="btn" href="#check">Check my eligibility</a><a class="btn ghost" href="#compat">Compatibility chart</a></div></div>
+<div><h2>Blood components</h2><div class="list"><div class="item"><span><b>Whole blood</b><br><small>Surgery, accidents, childbirth</small></span></div><div class="item"><span><b>Red cells</b><br><small>Anaemia and thalassemia</small></span></div><div class="item"><span><b>Platelets</b><br><small>Dengue and cancer treatment. Shelf life is only about 5 days</small></span></div><div class="item"><span><b>Plasma</b><br><small>Burns and clotting disorders</small></span></div></div></div></div>
+<h2 style="margin-top:24px">Frequently asked questions</h2>${[["Does donating hurt?","You feel a short pinch when the needle goes in. The collection itself takes about 10 minutes."],["How long does the whole visit take?","Around 45 minutes, including registration, a quick health check, the donation and rest."],["Is it safe?","Yes. A new sterile needle and bag are used for every donor."],["What should I do afterwards?","Rest for 10 to 15 minutes, drink plenty of fluids, eat well and avoid heavy exercise for the rest of the day."],["How often can I donate?","Whole blood can be donated again after at least 90 days in this app. Your blood bank may ask for a longer gap."]].map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("")}`},
+
+banklogin:{html:()=>`<h1>Blood Bank Login</h1><div class="two even"><form id="bl" class="panel"><h2 class="ph">Login</h2><div class="pb"><label>Email<input name="e" type="email" required></label><label>Password<input name="p" type="password" required></label><button class="btn big">Log in</button><p class="muted"><small>Demo: bank@jeevandhara.test / bank123</small></p></div></form>
+<form id="ab" class="panel"><h2 class="ph">Add your blood bank</h2><div class="pb"><label>Name<input name="n" required></label><label>City<input name="c" required></label><label>Phone<input name="ph" type="tel" required></label><label>Category<select name="cat"><option>Government</option><option>Private</option><option>Charitable</option></select></label><button class="btn">Submit</button></div></form></div>`,
+bind(){$("#bl").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);if(f.get("e")==="bank@jeevandhara.test"&&f.get("p")==="bank123"){S.bank=S.banks[0];go("bank")}else flash("Email or password is wrong.",1)};
+ $("#ab").onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));S.banks.push({n:f.n,c:f.c,ph:f.ph,cat:f.cat,lat:12.97,lng:77.59,s:st(0)});e.target.reset();flash("Blood bank added. On the real site an admin verifies it first.")}}},
+
+bank:{html:()=>{const b=S.bank,rs=S.breqs.filter(r=>r.bank===b.n);return`<h1>${esc(b.n)}</h1><p class="muted">${esc(b.c)}, ${b.cat}</p><div class="two even"><div><h2>Blood requests</h2><div class="list">${rs.map(r=>`<div class="item"><span><b class="tag">${r.g}</b> ${r.u} unit(s) ${r.comp}${r.type==="Thalassemia patient"?' <span class="pill">Thalassemia</span>':""}<br><small>${esc(r.patient)}, ${esc(r.ph)}</small></span>${r.status==="Pending"?`<span><button class="btn" data-a="${r.id}">Accept</button> <button class="btn ghost" data-r="${r.id}">Reject</button></span>`:`<span class="pill">${r.status}</span>`}</div>`).join("")||'<p class="muted">No requests for this blood bank yet. Send one from Request Blood, choosing City Central Blood Bank.</p>'}</div></div>
+<form id="sk" class="panel"><h2 class="ph">Update stock</h2><div class="pb"><label>Component<select id="sc">${COMP.map(c=>`<option>${c}</option>`).join("")}</select></label><div class="grid2" id="sg"></div><button class="btn">Save stock</button> <button type="button" class="btn ghost" id="bo">Log out</button></div></form></div>`},
+bind(){const b=S.bank,fill=()=>{const c=$("#sc").value;$("#sg").innerHTML=G.map(g=>`<label>${g}<input type="number" min="0" name="${g}" value="${b.s[c][g]}"></label>`).join("")};fill();$("#sc").onchange=fill;
+ $("#sk").onsubmit=e=>{e.preventDefault();const c=$("#sc").value,f=new FormData(e.target);G.forEach(g=>b.s[c][g]=Math.max(0,+f.get(g)||0));flash("Stock updated. It now shows in Blood Availability.")};
+ document.querySelectorAll("[data-a],[data-r]").forEach(x=>x.onclick=()=>{const r=S.breqs.find(r=>r.id==(x.dataset.a||x.dataset.r));r.status=x.dataset.a?"Accepted":"Rejected";R.bank.render();flash("Request "+r.status.toLowerCase()+". SMS sent to "+r.ph+".")});
+ $("#bo").onclick=()=>{S.bank=null;go("")}}},
+
+camps:{html:()=>`<h1>Donation Camps</h1><div class="two even"><div class="list">${S.camps.map((c,i)=>`<div class="item"><span><b>${esc(c.n)}</b>${c.new?' <span class="pill">Pending approval</span>':""}<br>${esc(c.d)}<br><small>${esc(c.p)}</small></span><button class="btn ${c.r?"":"ghost"}" data-i="${i}">${c.r?"Registered":"Pre-register"}</button></div>`).join("")}</div>
+<form id="nc" class="panel"><h2 class="ph">Register a camp</h2><div class="pb"><label>Camp name<input name="n" required></label><label>Date and time<input name="d" required placeholder="Sat 16 Jan, 9 am"></label><label>Venue<input name="p" required></label><label>Organiser<input name="o" required></label><button class="btn">Submit camp</button></div></form></div>`,
+bind(){document.querySelectorAll("[data-i]").forEach(b=>b.onclick=()=>{if(!S.me)return flash("Log in to pre-register for a camp.",1);const c=S.camps[b.dataset.i];c.r=!c.r;R.camps.render()});
+ $("#nc").onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));S.camps.push({n:f.n,d:f.d,p:f.p+" (by "+f.o+")",r:0,new:1});R.camps.render();flash("Camp submitted for approval.")}}},
+
+check:{html:()=>`<form id="ck" class="card narrow"><h1>Can I donate?</h1>
+<label>Age<input name="a" type="number" min="1" max="99" required></label><label>Weight in kg<input name="w" type="number" min="20" max="200" required></label>
+<label>Last donation date (leave empty if never)<input name="l" type="date"></label>
+<label class="check"><input type="checkbox" name="f"> I feel well today, with no fever or cold</label>
+<label class="check"><input type="checkbox" name="t"> No tattoo, piercing or surgery in the last 6 months</label><button class="btn big">Check</button><p class="ans" id="ca"></p></form>`,
+bind(){$("#ck").onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),w=[];
+ if(f.a<18||f.a>65)w.push("Donors must be 18 to 65 years old.");if(f.w<50)w.push("You need to weigh at least 50 kg.");
+ if(f.l&&days(f.l)<90)w.push("Wait until 90 days after your last donation.");if(!f.f)w.push("Donate only when you feel well.");if(!f.t)w.push("Wait 6 months after a tattoo, piercing or surgery.");
+ $("#ca").innerHTML=w.length?"Not yet:<br>"+w.map(esc).join("<br>"):"You are eligible to donate. Drink water and eat before you go."}}},
+
+compat:{html:()=>`<h1>Blood compatibility</h1><p class="muted">Tap a blood group.</p><div class="chips" style="max-width:480px">${G.map(g=>`<button class="chip" data-g="${g}">${g}</button>`).join("")}</div><div id="cr"></div>`,
+bind(){const show=g=>{document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on",c.dataset.g===g));
+ $("#cr").innerHTML=`<p class="ans"><b>${g}</b> can give to: ${GIVE[g].map(x=>`<span class="pill">${x}</span>`).join("")}</p><p class="ans"><b>${g}</b> can receive from: ${G.filter(x=>GIVE[x].includes(g)).map(x=>`<span class="pill">${x}</span>`).join("")}</p>`};
+ document.querySelectorAll(".chip").forEach(c=>c.onclick=()=>show(c.dataset.g));show(S.me?S.me.g:"O+")}},
+
+volunteer:{html:()=>`<form id="vo" class="card narrow"><h1>Volunteer</h1><p class="muted">Help even if you cannot donate blood.</p>
+${["Transport donors or blood","Help at donation camps","Coordinate requests","Spread awareness"].map(r=>`<label class="check"><input type="checkbox" name="r" value="${r}" ${S.me.vol.includes(r)?"checked":""}> ${r}</label>`).join("")}
+<button class="btn big" style="margin-top:12px">Save</button></form>`,
+bind(){$("#vo").onsubmit=e=>{e.preventDefault();S.me.vol=new FormData(e.target).getAll("r");flash(S.me.vol.length?"Thank you. Coordinators will contact you for these roles.":"Volunteer roles cleared.")}}},
+
+profile:{html:()=>{const m=S.me;return`<div class="two"><form id="pf" class="card"><h1>Profile</h1><label>Phone<input name="ph" value="${esc(m.ph)}"></label>
+<div class="grid2"><label>Blood group<select name="g">${G.map(g=>`<option ${g===m.g?"selected":""}>${g}</option>`).join("")}</select></label><label>City<input name="c" value="${esc(m.c)}"></label></div>
+<label>Last donation<input name="last" type="date" value="${m.last}"></label><label class="check"><input type="checkbox" name="ok" ${m.ok?"checked":""}> I am available to donate</label>
+<p class="muted">Next eligible: <b>${nextOk(m)}</b></p><button class="btn">Save</button></form>
+<div><div class="card link"><div><h2>WhatsApp</h2><small>${m.wa?"Linked":"Not linked"}</small></div><button class="btn ghost" id="pw">${m.wa?"Unlink":"Link"}</button></div>
+<div class="card link"><div><h2>Gmail</h2><small>${m.mail?"Connected":"Not connected"}</small></div><button class="btn ghost" id="pm">${m.mail?"Disconnect":"Connect"}</button></div>
+<button class="btn ghost" id="out">Log out</button></div></div>`},
+bind(){const m=S.me;$("#pf").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);Object.assign(m,{ph:f.get("ph"),g:f.get("g"),c:f.get("c"),last:f.get("last"),ok:f.get("ok")?1:0});R.profile.render();flash("Details saved.")};
+ $("#pw").onclick=()=>{m.wa=!m.wa;R.profile.render()};$("#pm").onclick=()=>{m.mail=!m.mail;R.profile.render()};$("#out").onclick=()=>{S.me=null;go("")}}}
+};
+for(const k in R)R[k].render=()=>draw(k);
+const pub=["start","emergency","signup","sent","find","nearby","camps","check","compat","learn","banklogin"];
+function draw(p){const r=R[p];$("#view").innerHTML=r.html();r.bind&&r.bind()}
+function route(){let p=location.hash.replace("#",""),msg="";if(!R[p])p="start";
+ if(p==="bank"&&!S.bank)p="banklogin";else if(p!=="bank"&&!pub.includes(p)&&!S.me){p="start";msg="Please log in to use that page."}
+ flash(msg,!!msg);draw(p);
+ const L=[["home","Home"],["find","Blood Availability"],["nearby","Nearby Banks"],["request","Request Blood"],["camps","Donation Camps"],["appointment","Appointment"],["donations","My Donations"],["learn","About Donation"],["volunteer","Volunteer"]];
+ const on=k=>k==="home"?(p==="home"||p==="start"):k==="learn"?["learn","check","compat"].includes(p):p===k;
+ $("#nav").innerHTML=L.map(([k,l])=>`<a href="${k==="home"?(S.me?"#home":"#"):"#"+k}" class="${on(k)?"on":""}">${l}</a>`).join("")+(S.me?`<a href="#profile" class="${p==="profile"?"on":""}">My Profile</a>`:`<a href="#">Donor Login</a>`);
+ $("#bnk").href=S.bank?"#bank":"#banklogin";
+ document.querySelector(".brand").href=S.me?"#home":"#";document.querySelector(".top .sos").hidden=p==="emergency";$("#note").hidden=p==="start";scrollTo(0,0)}
+document.querySelectorAll(".util [data-s]").forEach(b=>b.onclick=()=>{document.documentElement.style.fontSize=b.dataset.s+"px"});
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
